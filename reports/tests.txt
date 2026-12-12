@@ -1,0 +1,19 @@
+test_conflicting_installation_fee_expands_both_sources (test_bot.AnswerTests.test_conflicting_installation_fee_expands_both_sources) ... ok
+test_exact_day_is_undefined (test_bot.AnswerTests.test_exact_day_is_undefined) ... ok
+test_live_outage_not_in_static_articles (test_bot.AnswerTests.test_live_outage_not_in_static_articles) ... ok
+test_missing_gemini_configuration (test_bot.AnswerTests.test_missing_gemini_configuration) ... ok
+test_multiple_unrelated_intents (test_bot.AnswerTests.test_multiple_unrelated_intents) ... ok
+test_private_identity_is_not_disclosed (test_bot.AnswerTests.test_private_identity_is_not_disclosed) ... ok
+test_undocumented_product (test_bot.AnswerTests.test_undocumented_product) ... ok
+test_unrelated_similarity_cannot_authorize_free_upgrade (test_bot.AnswerTests.test_unrelated_similarity_cannot_authorize_free_upgrade) ... ok
+test_weak_similarity_abstains (test_bot.AnswerTests.test_weak_similarity_abstains) ... ok
+test_real_sdk_with_simulated_selection_and_verdict (test_bot.GeminiProtocolTests.test_real_sdk_with_simulated_selection_and_verdict) ... Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+ok
+test_unsupported_verdict_is_rejected (test_bot.GeminiProtocolTests.test_unsupported_verdict_is_rejected) ... ok
+test_wrong_reference_is_rejected (test_bot.GeminiProtocolTests.test_wrong_reference_is_rejected) ... ok
+test_source_contract (test_bot.SourceTests.test_source_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.649s
+
+OK

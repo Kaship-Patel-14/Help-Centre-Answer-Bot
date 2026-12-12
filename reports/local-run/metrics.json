@@ -1,0 +1,18 @@
+{
+  "rows": 60,
+  "matching_status": 60,
+  "required_citations_present": 60,
+  "rows_with_invalid_ids": 0,
+  "targeted_questions": 52,
+  "hit_at_1": 41,
+  "any_at_8": 50,
+  "all_at_8": 50,
+  "required_multiple_sources": 10,
+  "multiple_sources_cited": 11,
+  "expected_abstentions": 17,
+  "correct_abstentions": 17,
+  "missing_from_raw_top_8": [
+    "Q01",
+    "Q24"
+  ]
+}

@@ -1,0 +1,61 @@
+id,answer,article_ids
+Q01,"I can explain how to upgrade. I can’t change your account or authorize a free upgrade. In the Hearth app, open My Plan. Upgrades start within one hour and you pay the price difference for the remaining days of the month.",A07
+Q02,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q03,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q04,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q05,A blinking red LOS light indicates a fibre-line problem. Raise a complaint and avoid repeated restarts.,A11
+Q06,"A lost or damaged router incurs a ₹1,500 deduction. With the stated ₹1,000 deposit, the remaining charge is ₹500 (₹1,500 − ₹1,000).",A20
+Q07,Downgrades start with the next billing cycle. You cannot downgrade during a prepaid period.,A07
+Q08,"I can’t confirm which schedule governs. A01 lists Plus: 300 Mbps, ₹899 per month. A02 lists Plus: 200 Mbps, ₹799 per month. Prices exclude GST.",A01;A02
+Q09,Email grievance@hearthfibre.in with your ticket number if your complaint is still unresolved after seven days. The officer replies within three working days.,A16
+Q10,"I can’t confirm the installation charge. A08 lists ₹500, waived for 6- or 12-month prepayment. A09 lists ₹1,000 for all new connections. Please confirm the fee before booking.",A08;A09
+Q11,"A connection cannot be shifted between cities. Hearth requires cancellation and a new booking for an intercity move. Delhi is outside its listed service cities, so a new Hearth connection there is unavailable.",A17;A40
+Q12,Change plans under My Plan in the Hearth app. Upgrades start within one hour. You pay the difference for the remaining days of the month.,A07
+Q13,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q14,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q15,"I can’t confirm which schedule governs. A01 lists Max: 1 Gbps, ₹1,499 per month. A02 lists Max: 500 Mbps, ₹1,199 per month. Prices exclude GST.",A01;A02
+Q16,I can’t provide a subscriber’s identity or home address. Hearth shares connection logs only with authorities on a valid legal request.,A38
+Q17,The visit costs ₹300 on your next bill if the fault is in your own device or home wiring. Visits for faults in Hearth’s network or router are free.,A35
+Q18,"I can’t confirm one monthly price. For an eligible monthly Plus customer aged 60+ with age proof, A31 gives 10% off. Using A01, ₹899 × 0.90 = ₹809.10 before GST. Using A02, ₹799 × 0.90 = ₹719.10. Hearth needs to confirm the applicable price list.",A01;A02;A31
+Q19,"If your complaint remains unresolved after seven days, email grievance@hearthfibre.in with your ticket number. The grievance officer replies within three working days.",A15;A16
+Q20,Open Billing → Invoices in the Hearth app and download the invoice as a PDF.,A06
+Q21,Vacation mode is unavailable during a prepaid period.,A28
+Q22,"A GSTIN cannot be added to an invoice already issued. For future invoices, request the change in the Hearth app under Help → Billing.",A06
+Q23,"I can’t confirm the vacation-mode terms. A28 describes ₹99 per month, activation in the app and up to 60 days per year. A29 describes a free pause of up to 30 days at a time through support. Please confirm the applicable terms with Hearth.",A28;A29
+Q24,Hearth does not compensate area outages shorter than 24 hours. A full-month refund is unsupported for the reported duration.,A14
+Q25,Changing the Wi-Fi name or password disconnects all devices. Reconnect each device to the Wi-Fi network using the new password.,A25
+Q26,The landline add-on covers local and STD calls within India. International calls are unsupported.,A33
+Q27,"On a monthly plan, service continues to the end of the current billing month. Hearth does not refund the portion already billed.",A18
+Q28,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q29,"For a serviceable address in the same city, the first shift in a 12-month period is free. Each subsequent shift in that period costs ₹500.",A17
+Q30,"All plans have unlimited data. After 3,300 GB in a billing month, speed drops to 20 Mbps until month-end. A 500 GB full-speed top-up costs ₹199.",A23
+Q31,Both people must submit ID proof under Account → Transfer in the app. There is no fee. Transfer takes up to three working days and the deposit moves to the new holder.,A26
+Q32,Approved refunds are sent to the original payment method within 7–10 working days of approval.,A19
+Q33,Support agents cannot remove the automatic late fee.,A04
+Q34,"I don’t know whether a single website category can be scheduled for one phone. In the app, Wi-Fi → Parental Controls offers category blocking and separate internet off-hours for each device.",A24
+Q35,"For an area outage longer than 24 hours, Hearth automatically credits one day’s charges per full outage day on the next bill. Two full outage days qualify for two days’ charges.",A14
+Q36,"Hearth serves Bengaluru, Pune, Hyderabad and Chennai. Check your specific building by entering the address in the Hearth app.",A40
+Q37,I don’t know the live outage status for your address. Open Network Status in the Hearth app to check your area.,A13
+Q38,"First test speed on a laptop connected to the router by cable. Restart the router after 30 seconds off. For Wi-Fi, move closer and try 5 GHz. Raise a complaint if wired speed stays below 80% of plan speed for more than a day.",A12
+Q39,Static IP costs ₹200 per month on Plus and Max. It is unavailable on Basic. Eligible customers can add it in My Plan → Add-ons.,A21
+Q40,"I can’t guarantee a Wi-Fi speed in every room. Plan speed is delivered to the router. Distance, walls and device capabilities affect Wi-Fi speed.",A34
+Q41,Hearth does not sell your personal data.,A38
+Q42,Your monthly bill is generated on the 1st and payment is due by the 10th.,A03
+Q43,Basic and Plus customers can swap to a Wi-Fi 6 router for a one-time ₹999 charge. Request it in the app under Wi-Fi → Router. Max already includes a Wi-Fi 6 router.,A36
+Q44,"I can’t confirm the combined monthly price because the two plan tables disagree. A21 lists a ₹200 monthly add-on for Plus and Max. Using A01, the listed amounts add to ₹1,499 + ₹200 = ₹1,699. A02 lists no 1 Gbps plan, and A21 does not specify the tax treatment of the add-on. Please confirm the applicable price and pre-tax total.",A01;A02;A21
+Q45,"I can’t confirm the annual offer. A01 says one month free for 12-month prepayment, while A02 says two months free.",A01;A02
+Q46,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q47,"Share your referral code from the app. When your friend is connected and pays their first bill, you each receive ₹300 credit on your next bill.",A30
+Q48,Hearth aims to fix complaints within 48 hours. You can escalate an unresolved complaint after seven days.,A15
+Q49,"Wi-Fi speed can be lower than the speed delivered to the router. A 1 Gbps plan typically gives 400–700 Mbps over Wi-Fi 6 near the router. Distance, walls and your device matter. Compare with a wired test.",A34
+Q50,"Basic and Plus include no streaming apps. Max includes StreamBox Premium and Cinevo, which you can activate under Benefits.",A22
+Q51,The 10% senior discount is for people aged 60 or above on monthly Basic or Plus plans with age proof. Max and prepaid plans are excluded.,A31
+Q52,"A deducted payment shown as failed is automatically reversed within five working days. If it is still missing, raise a complaint with the bank reference number.",A37
+Q53,"Provide one photo ID (Aadhaar, passport, driving licence or voter ID) and one installation-address proof (rent agreement, electricity bill or Aadhaar showing the same address).",A27
+Q54,"For office or business connections, write to business@hearthfibre.in.",A32
+Q55,I don't know. The available Help Centre articles do not establish an answer to that question.,
+Q56,An unpaid bill after the 10th incurs a ₹100 late fee on the next bill. The articles differ on the suspension cutoff. A04 says on the 25th and A13 says after the 25th. A04 says service returns within two hours of payment.,A04;A13
+Q57,Chat in the Hearth app is available from 8 am to 10 pm. Phone support at 1800-200-4141 is available 24 hours a day.,A39
+Q58,"Hearth refunds unused full prepaid months, less a ₹500 cancellation charge. Cancel under My Plan → Cancel in the app. The amount depends on the full months remaining.",A18
+Q59,"Hearth accepts UPI, debit or credit cards and net banking in the app or on the website. Cash and cheques are not accepted.",A05
+Q60,"After cancellation Hearth schedules a free pickup within five days. The ₹1,000 router deposit is refunded within 7–10 working days after pickup. Refunds go to the original payment method. A missing or damaged router is subject to a deduction.",A19;A20

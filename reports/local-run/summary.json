@@ -1,0 +1,18 @@
+{
+  "questions": 60,
+  "answered": 43,
+  "unanswered": 17,
+  "by_status": {
+    "policy_response": 5,
+    "insufficient": 9,
+    "answered": 38,
+    "conflict": 7,
+    "live_data": 1
+  },
+  "mode": "local",
+  "encoder": "onnx",
+  "model": null,
+  "index": "hearth-5325b91ae1d820d7172d",
+  "k": 8,
+  "min_similarity": 0.24
+}
